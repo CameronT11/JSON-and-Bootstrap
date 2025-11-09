@@ -1,0 +1,15 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h1 {
+  font-weight: bold;
+}
+
+.card {
+  border-radius: 1rem;
+}
+
+img {
+  max-height: 300px;
+}
